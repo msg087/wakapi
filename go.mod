@@ -10,7 +10,7 @@ require (
 	github.com/emvi/logbuch v1.2.0
 	github.com/getsentry/sentry-go v0.17.0
 	github.com/glebarez/sqlite v1.7.0
-	github.com/go-chi/chi/v5 v5.0.8
+	github.com/go-chi/chi/v5 v5.2.2
 	github.com/gorilla/schema v1.2.0
 	github.com/gorilla/securecookie v1.1.1
 	github.com/gorilla/sessions v1.2.1
